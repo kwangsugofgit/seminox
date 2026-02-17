@@ -1,12 +1,50 @@
-<section class="contact">
-  <h2>오시는 길</h2>
-  <p>회사 주소 및 지도를 통한 위치 안내</p>
-  <p>(서울 주소 또는 정확 위치 입력)</p>
-  <h3>문의하기</h3>
-  <form>
-    <input type="text" placeholder="이름" required>
-    <input type="email" placeholder="이메일" required>
-    <textarea placeholder="문의 내용을 입력하세요" required></textarea>
-    <button type="submit">보내기</button>
-  </form>
-</section>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>문의/오시는 길 - SEMINOX</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!--헤더 포함-->
+  <div id="header-placeholder"></div>
+
+  <section class="contact">
+    <h2>오시는 길</h2>
+    <div class="location-info">
+      <p><strong>주소:</strong> 서울시 서초구 매헌로 52, 401호</p>
+      <p><strong>Mobile:</strong> 010-2223-0706</p>
+      <p><strong>Tel:</strong> 02-6369-0720</p>
+      <p><strong>Fax:</strong> 02-6369-0720</p>
+      <p><strong>이메일:</strong> info@seminox.co.kr</p>
+    </div>
+    
+    <!-- 네이버 지도 링크 -->
+    <div class="map-container">
+      <a href="https://map.naver.com/v5/search/%EC%84%9C%EC%9A%B8%EC%8B%9C%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EB%A7%A4%ED%97%8C%EB%A1%9C%2052" target="_blank" rel="noopener noreferrer" class="map-link">
+        <img src="assets/img/map-placeholder.png" alt="SEMINOX 위치 - 서울시 서초구 매헌로 52, 401호" class="map-image">
+        <div class="map-overlay">
+          <span class="map-icon">📍</span>
+          <p>클릭하여 네이버 지도에서 보기</p>
+        </div>
+      </a>
+      <p class="map-note">💡 실제 지도 이미지로 교체하려면: 네이버 지도에서 위치를 캡처하여 <code>assets/img/map-placeholder.png</code> 파일을 교체하세요.</p>
+    </div>
+
+    <h3>문의하기</h3>
+    <form class="contact-form">
+      <input type="text" placeholder="이름" required>
+      <input type="email" placeholder="이메일" required>
+      <textarea placeholder="문의 내용을 입력하세요" rows="5" required></textarea>
+      <button type="submit" class="btn">보내기</button>
+    </form>
+  </section>
+
+  <!--푸터 포함-->
+  <div id="footer-placeholder"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
