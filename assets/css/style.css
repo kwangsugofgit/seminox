@@ -27,7 +27,38 @@
   --overlay-color: rgba(0, 119, 204, 0.85);
 }
 
-/* 다크 모드 */
+/* OS 다크모드 설정에 따라 자동 적용 */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-primary: #1a1a1a;
+    --bg-secondary: #2d2d2d;
+    --bg-tertiary: #252525;
+    --text-primary: #e0e0e0;
+    --text-secondary: #b0b0b0;
+    --text-light: #a0a0a0;
+    --border-color: #404040;
+    --border-light: #3a3a3a;
+    --accent-color: #4a9eff;
+    --accent-hover: #6bb0ff;
+    --shadow-light: rgba(0,0,0,0.3);
+    --shadow-medium: rgba(0,0,0,0.4);
+    --shadow-dark: rgba(0,0,0,0.5);
+    --footer-bg: #0f0f0f;
+    --footer-border: #2a2a2a;
+    --footer-text: #e0e0e0;
+    --footer-text-muted: #808080;
+    --gradient-start: #2d2d2d;
+    --gradient-end: #1a1a1a;
+    --warning-bg: #3d3416;
+    --warning-border: #d9a406;
+    --warning-text: #f5d78e;
+    --code-bg: #3a3a3a;
+    --code-text: #ff6b9d;
+    --overlay-color: rgba(74, 158, 255, 0.85);
+  }
+}
+
+/* 수동 다크 모드 (사용자가 직접 선택한 경우) */
 body.dark-mode {
   --bg-primary: #1a1a1a;
   --bg-secondary: #2d2d2d;
@@ -54,6 +85,35 @@ body.dark-mode {
   --code-bg: #3a3a3a;
   --code-text: #ff6b9d;
   --overlay-color: rgba(74, 158, 255, 0.85);
+}
+
+/* 수동 라이트 모드 (사용자가 직접 선택한 경우) */
+body.light-mode {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9f9f9;
+  --bg-tertiary: #fff;
+  --text-primary: #333;
+  --text-secondary: #666;
+  --text-light: #555;
+  --border-color: #e0e0e0;
+  --border-light: #ddd;
+  --accent-color: #0077cc;
+  --accent-hover: #005fa3;
+  --shadow-light: rgba(0,0,0,0.1);
+  --shadow-medium: rgba(0,0,0,0.15);
+  --shadow-dark: rgba(0,0,0,0.2);
+  --footer-bg: #2c3e50;
+  --footer-border: #34495e;
+  --footer-text: #ecf0f1;
+  --footer-text-muted: #95a5a6;
+  --gradient-start: #f5f7fa;
+  --gradient-end: #c3cfe2;
+  --warning-bg: #fff3cd;
+  --warning-border: #ffc107;
+  --warning-text: #856404;
+  --code-bg: #fff;
+  --code-text: #c7254e;
+  --overlay-color: rgba(0, 119, 204, 0.85);
 }
 
 /* 기본 스타일 */
@@ -137,6 +197,11 @@ body {
 .theme-toggle:hover {
   background: var(--bg-secondary);
   transform: scale(1.05);
+  border-color: var(--accent-color);
+}
+
+.theme-toggle:active {
+  transform: scale(0.95);
 }
 
 /* 히어로 섹션 */
